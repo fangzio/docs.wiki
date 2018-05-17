@@ -4,7 +4,7 @@
 
 序号|名称|类型|示例|是否必须|更多限制|描述
 -|-|-|-|-|-|-
-1|outOrderNo|string|P514355981022494691|是|最多50位|客户订单号
+1|outOrderNo|string|P514355981|是|最多50位|客户订单号
 2|recipient|string|朱小明|是||收货人
 3|mobile|string|18855558888|是||联系方式
 4|province|string|安徽省|是||收货省份
@@ -16,7 +16,7 @@
 10|discount|float|10.02|否|最多两位小数|优惠金额
 11|totalAmount|float|123.12|是|最多两位小数|供货总金额
 12|payWay|string|微信|否||支付方式
-13|payCode|string|420000000xxx162500|否||支付单号
+13|payCode|string|4200xxx162500|否||支付单号
 14|payTime|date|2018-01-01 12:01:01|否||支付时间
 15|orderTime|date|2018-01-01 12:01:01|是||订单时间
 16|remark|string||否||备注
