@@ -1,0 +1,69 @@
+请求参数：
+
+订单：
+
+序号|名称|类型|示例|是否必须|更多限制|描述
+-|-|-|-|-|-|-
+1|outOrderNo|string|P514355981022494691|是|最多50位|客户订单号
+2|recipient|string|朱小明|是||收货人
+3|mobile|string|18855558888|是||联系方式
+4|province|string|安徽省|是||收货省份
+5|city|string|合肥市|是||收货城市
+6|county|string|庐阳区|是||收货区县
+7|address|string|XX大街1号|是||详细地址
+8|IDCard|string|211003199409070945|是||身份证
+9|freight|float|10.02|否|最多两位小数|运费
+10|discount|float|10.02|否|最多两位小数|优惠金额
+11|totalAmount|float|123.12|是|最多两位小数|供货总金额
+12|payWay|string|微信|否||支付方式
+13|payCode|string|420000000xxx162500|否||支付单号
+14|payTime|date|2018-01-01 12:01:01|否||支付时间
+15|orderTime|date|2018-01-01 12:01:01|是||订单时间
+16|remark|string||否||备注
+17|goods|array||是||订单商品
+
+goods：
+
+序号|名称|类型|示例|是否必须|更多限制|描述
+-|-|-|-|-|-|-
+1|outSku|string|ZM100001|是||供应商商品sku
+2|outQuantity|int|2|是||数量
+3|outPrice|float|100.11|是|最多两位小数|供应商供货价格
+
+响应参数：
+
+序号|名称|类型|示例|是否必须|描述
+-|-|-|-|-|-
+1|code|string|00000|是|返回码
+2|message|string|创建订单成功|是|返回信息
+3|data|array||否|返回数据
+
+请求示例：
+
+```json
+{
+    "outOrderNo": "P514355981022494691",
+    "recipient": "朱小明",
+    "mobile": "18855558888",
+    "province": "安徽省",
+    "city": "合肥市",
+    "county": "庐阳区",
+    "address": "XX大街1号",
+    "IDCard": "211003199409070945",
+    "freight": 10.02,
+    "discount": 10.02,
+    "totalAmount": 123.12,
+    "payWay": "微信",
+    "payCode": "420000000xxx162500",
+    "payTime": "2018-01-01 12:01:01",
+    "orderTime": "2018-01-01 12:01:01",
+    "remark": "备注",
+    " goods ": [
+        {
+            "outSku": "ZM100001",
+            "outQuantity": 2,
+            "outPrice": 100.11
+        }
+    ]
+}
+```
