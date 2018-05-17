@@ -4,14 +4,14 @@
 
 序号|名称|类型|示例|是否必须|更多限制|描述
 -|-|-|-|-|-|-
-1|outOrderNo|string|P514355981|是|最多50位|客户订单号
+1|outOrderNo|string|P5143559812342|是|最多50位|客户订单号
 2|recipient|string|朱小明|是||收货人
 3|mobile|string|18855558888|是||联系方式
 4|province|string|安徽省|是||收货省份
 5|city|string|合肥市|是||收货城市
 6|county|string|庐阳区|是||收货区县
 7|address|string|XX大街1号|是||详细地址
-8|IDCard|string|211003199409070945|是||身份证
+8|IDCard|string|21100xxxx945|是||身份证
 9|freight|float|10.02|否|最多两位小数|运费
 10|discount|float|10.02|否|最多两位小数|优惠金额
 11|totalAmount|float|123.12|是|最多两位小数|供货总金额
