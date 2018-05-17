@@ -2,8 +2,6 @@
 
 订单：
 
-<style> table th:nth-of-type(1) {width:100px;} </style>
-
 序号|名称|类型|示例|是否必须|更多限制|描述
 -|-|-|-|-|-|-
 1|outOrderNo|string|P51435598|是|最多50位|客户订单号
