@@ -4,7 +4,7 @@
 
 序号|名称|类型|示例|是否必须|更多限制|描述
 -|-|-|-|-|-|-
-1|outOrderNo|string|P5143559812342|是|最多50位|客户订单号
+1|outOrderNo|string|P51435598|是|最多50位|客户订单号
 2|recipient|string|朱小明|是||收货人
 3|mobile|string|18855558888|是||联系方式
 4|province|string|安徽省|是||收货省份
