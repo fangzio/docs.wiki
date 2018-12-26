@@ -14,11 +14,11 @@
 8|IDCard|string|21100xxxx945|是||身份证
 9|freight|float|10.02|否|最多两位小数|运费
 10|discount|float|10.02|否|最多两位小数|优惠金额
-11|totalAmount|float|123.12|是|最多两位小数|供货总金额
+11|totalAmount|float|200.00|是|最多两位小数|供货总金额
 12|isTruePay|bool|true|否||是否真实支付
-13|goodsAmount|float|100.01|否|最多两位小数，isTruePay为true时，此字段必选|支付的商品金额
-14|payAmount|float|true|否|最多两位小数，isTruePay为true时，此字段必选|用户支付金额
-15|taxFee|float|1.0|否|最多两位小数，isTruePay为true时，此字段必选，不可以为0|订单税费
+13|goodsAmount|float|260.00|否|最多两位小数，isTruePay为true时，此字段必选|支付的商品金额
+14|payAmount|float|260.00|否|最多两位小数，isTruePay为true时，此字段必选|用户支付金额
+15|taxFee|float|26.0|否|最多两位小数，isTruePay为true时，此字段必选，不可以为0|订单税费
 16|payWay|string|微信|否|isTruePay为true时，此字段必选|支付方式
 17|payCode|string|4200xxx162500|否|isTruePay为true时，此字段必选|支付单号
 18|payTime|date|2018-01-01 12:01:01|否|isTruePay为true时，此字段必选|支付时间
@@ -32,7 +32,7 @@ goods：
 -|-|-|-|-|-|-
 1|outSku|string|ZM100001|是||供应商商品sku
 2|outQuantity|int|2|是||数量
-3|outPrice|float|100.11|是|最多两位小数|供应商供货价格
+3|outPrice|float|100.00|是|最多两位小数|供应商供货价格
 4|payPrice|float|130.00|否|最多两位小数，isTruePay为true时，此字段必选|申报单价
 5|taxFee|float|26.00|否|最多两位小数，isTruePay为true时，此字段必选，不可以为0|该商品总税费（如，购买该sku数量为2，已经乘了数量）
 
@@ -58,9 +58,13 @@ goods：
     "IDCard": "211003199409070945",
     "freight": 10.02,
     "discount": 10.02,
-    "totalAmount": 123.12,
+    "totalAmount": 200.00,
+    "isTruePay":true,
     "payWay": "微信",
     "payCode": "420000000xxx162500",
+    "payAmount":260.00,
+    "goodsAmount":260.00,
+    "taxFee":26.0,
     "payTime": "2018-01-01 12:01:01",
     "orderTime": "2018-01-01 12:01:01",
     "remark": "备注",
@@ -68,7 +72,9 @@ goods：
         {
             "outSku": "ZM100001",
             "outQuantity": 2,
-            "outPrice": 100.11
+            "outPrice": 100.00,
+            "payPrice":130.00,
+            "taxFee":26
         }
     ]
 }
