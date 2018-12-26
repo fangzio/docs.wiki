@@ -4,7 +4,7 @@
 
 序号|名称|类型|示例|是否必须|更多限制|描述
 -|-|-|-|-|-|-
-1|outOrderNo|string|P514355981022494691|是|最多50位|客户订单号
+1|outOrderNo|string|P514355981022494691|是|最多50位(isTruePay为true时，订单号必须与支付单里一致)|客户订单号
 2|recipient|string|朱小明|是||收货人
 3|mobile|string|18855558888|是||联系方式
 4|province|string|安徽省|是||收货省份
@@ -15,12 +15,15 @@
 9|freight|float|10.02|否|最多两位小数|运费
 10|discount|float|10.02|否|最多两位小数|优惠金额
 11|totalAmount|float|123.12|是|最多两位小数|供货总金额
-12|payWay|string|微信|否||支付方式
-13|payCode|string|4200xxx162500|否||支付单号
-14|payTime|date|2018-01-01 12:01:01|否||支付时间
-15|orderTime|date|2018-01-01 12:01:01|是||订单时间
-16|remark|string||否||备注
-17|goods|array||是||订单商品
+12|isTruePay|bool|true|否||是否真实支付
+13|goodsAmount|float|100.01|否|最多两位小数，isTruePay为true时，此字段必选|支付的商品金额
+14|payAmount|float|true|否|最多两位小数，isTruePay为true时，此字段必选|用户支付金额
+15|payWay|string|微信|否|isTruePay为true时，此字段必选|支付方式
+16|payCode|string|4200xxx162500|否|isTruePay为true时，此字段必选|支付单号
+17|payTime|date|2018-01-01 12:01:01|否|isTruePay为true时，此字段必选|支付时间
+18|orderTime|date|2018-01-01 12:01:01|是||订单时间
+19|remark|string||否||备注
+20|goods|array||是||订单商品
 
 goods：
 
@@ -29,6 +32,8 @@ goods：
 1|outSku|string|ZM100001|是||供应商商品sku
 2|outQuantity|int|2|是||数量
 3|outPrice|float|100.11|是|最多两位小数|供应商供货价格
+4|payPrice|float|130.00|否|最多两位小数，isTruePay为true时，此字段必选|申报单价
+5|taxFee|float|26.00|否|最多两位小数，isTruePay为true时，此字段必选|该商品总税费（如，购买该sku数量为2，已经乘了数量）
 
 响应参数：
 
