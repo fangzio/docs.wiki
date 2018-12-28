@@ -22,9 +22,11 @@
 16|payWay|string|微信|否|isTruePay为true时，此字段必选|支付方式
 17|payCode|string|4200xxx162500|否|isTruePay为true时，此字段必选|支付单号
 18|payTime|date|2018-01-01 12:01:01|否|isTruePay为true时，此字段必选|支付时间
-19|orderTime|date|2018-01-01 12:01:01|是||订单时间
-20|remark|string||否||备注
-21|goods|array||是||订单商品
+19|shopPlatformCode|string|xxx|否|isTruePay为true时，此字段必选|电商平台编码
+20|shopPlatformName|string|xxx|否|isTruePay为true时，此字段必选|电商平台名称
+21|orderTime|date|2018-01-01 12:01:01|是||订单时间
+22|remark|string||否||备注
+23|goods|array||是||订单商品
 
 goods：
 
@@ -66,6 +68,8 @@ goods：
     "goodsAmount":260.00,
     "taxFee":26.0,
     "payTime": "2018-01-01 12:01:01",
+    "shopPlatformCode": "xxx",
+    "shopPlatformName": "xxx",
     "orderTime": "2018-01-01 12:01:01",
     "remark": "备注",
     " goods ": [
