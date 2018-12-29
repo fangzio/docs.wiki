@@ -16,17 +16,18 @@
 10|discount|float|10.02|否|最多两位小数|优惠金额
 11|totalAmount|float|200.00|是|最多两位小数|供货总金额
 12|isTruePay|bool|true|否||是否真实支付
-13|goodsAmount|float|260.00|否|最多两位小数，isTruePay为true时，此字段必选|支付的商品金额
-14|payAmount|float|260.00|否|最多两位小数，isTruePay为true时，此字段必选|用户支付金额
-15|taxFee|float|26.0|否|最多两位小数，isTruePay为true时，此字段必选，不可以为0|订单税费
-16|payWay|string|微信|否|isTruePay为true时，此字段必选|支付方式
-17|payCode|string|4200xxx162500|否|isTruePay为true时，此字段必选|支付单号
-18|payTime|date|2018-01-01 12:01:01|否|isTruePay为true时，此字段必选|支付时间
-19|shopPlatformCode|string|xxx|否|isTruePay为true时，此字段必选|电商平台编码
-20|shopPlatformName|string|xxx|否|isTruePay为true时，此字段必选|电商平台名称
-21|orderTime|date|2018-01-01 12:01:01|是||订单时间
-22|remark|string||否||备注
-23|goods|array||是||订单商品
+13|isHasTax|bool|true|否||商品支付单价是否含税，isTruePay为true时，此字段必选
+14|goodsAmount|float|260.00|否|最多两位小数，isTruePay为true时，此字段必选|支付的商品金额
+15|payAmount|float|260.00|否|最多两位小数，isTruePay为true时，此字段必选|用户支付金额
+16|taxFee|float|26.0|否|最多两位小数，isTruePay为true时，此字段必选，不可以为0|订单税费
+17|payWay|string|微信|否|isTruePay为true时，此字段必选|支付方式
+18|payCode|string|4200xxx162500|否|isTruePay为true时，此字段必选|支付单号
+19|payTime|date|2018-01-01 12:01:01|否|isTruePay为true时，此字段必选|支付时间
+20|shopPlatformCode|string|xxx|否|isTruePay为true时，此字段必选|电商平台编码
+21|shopPlatformName|string|xxx|否|isTruePay为true时，此字段必选|电商平台名称
+22|orderTime|date|2018-01-01 12:01:01|是||订单时间
+23|remark|string||否||备注
+24|goods|array||是||订单商品
 
 goods：
 
@@ -36,7 +37,7 @@ goods：
 2|outQuantity|int|2|是||数量
 3|outPrice|float|100.00|是|最多两位小数|供应商供货价格
 4|payPrice|float|130.00|否|最多两位小数，isTruePay为true时，此字段必选|申报单价
-5|taxFee|float|26.00|否|最多两位小数，isTruePay为true时，此字段必选，不可以为0|该商品总税费（如，购买该sku数量为2，已经乘了数量）
+5|taxFee|float|26.00|否|最多两位小数，isTruePay为true时，此字段必选，不可以为0，如果isHasTax为true时，可以为0|该商品总税费（如，购买该sku数量为2，已经乘了数量）
 
 响应参数：
 
@@ -62,6 +63,7 @@ goods：
     "discount": 10.02,
     "totalAmount": 200.00,
     "isTruePay":true,
+    "isHasTax":false,
     "payWay": "微信",
     "payCode": "420000000xxx162500",
     "payAmount":260.00,
