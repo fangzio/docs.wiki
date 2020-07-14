@@ -25,7 +25,7 @@
 19|payTime|date|2018-01-01 12:01:01|否|isTruePay为true时，此字段必选|支付时间
 20|shopPlatformCode|string|xxx|否|isTruePay为true时，此字段必选|电商平台编码
 21|shopPlatformName|string|xxx|否|isTruePay为true时，此字段必选|电商平台名称
-22|payerName|string|xxx|否|支付人名称
+22|payerName|string|xxx|否|isTruePay为true时，此字段必选|支付人名称
 23|orderTime|date|2018-01-01 12:01:01|是||订单时间
 24|remark|string||否||备注
 25|goods|array||是||订单商品
@@ -97,3 +97,14 @@ goods：
     "data": []
 }
 ```
+
+支付方式：
+
+序号|名称
+-|-
+1|支付宝
+2|微信
+3|易宝
+4|联动
+5|商盟
+6|通联
