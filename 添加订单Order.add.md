@@ -76,7 +76,7 @@ goods：
     "payerName":"xxx",
     "orderTime": "2018-01-01 12:01:01",
     "remark": "备注",
-    " goods ": [
+    "goods": [
         {
             "outSku": "ZM100001",
             "outQuantity": 2,
